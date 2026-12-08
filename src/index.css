@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{margin:0;overflow-x:hidden;font-family:Fredoka,system-ui,sans-serif}
+body{background:linear-gradient(#38bdf8,#0369a1);min-height:100vh;color:#0c4a6e}
+body{background:radial-gradient(circle at 50% -10%,#e0f2fe,#38bdf8 35%,#0369a1) fixed}

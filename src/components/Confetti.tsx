@@ -1,0 +1,2 @@
+import {motion} from 'framer-motion'
+export default function Confetti(){return <div className="fixed inset-0 pointer-events-none overflow-hidden z-20">{Array.from({length:28},(_,i)=><motion.div key={i} className="absolute text-2xl" style={{left:`${(i*37)%100}%`,top:-30}} animate={{y:'110vh',rotate:360}} transition={{duration:3+(i%4),repeat:Infinity,delay:(i%7)*0.3,ease:'linear'}}>{['🎉','⭐','✨','🪷'][i%4]}</motion.div>)}</div>}
